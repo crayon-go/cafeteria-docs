@@ -86,7 +86,7 @@ export function initSharePage(document, location, navigator) {
 // 예전에는 데이터베이스를 직접 읽었는데, 데이터베이스에 앱 확인(App Check)을 강제하면 앱이 아닌 곳의 읽기가 막힌다.
 
 const CARD_API = 'https://asia-northeast3-mintchoco-cafeteria.cloudfunctions.net/sharedCard';
-const MEAL_LABELS = { breakfast: '조식', lunch: '중식', dinner: '석식' };
+const MEAL_LABELS = { breakfast: '아침', lunch: '점심', dinner: '저녁' };
 
 /** 공유 페이지에서 사진을 보여주는 기간(일). 앱이 공유 링크로 받은 식단을 열어 두는 48시간과 맞춘다. */
 export const PREVIEW_DAYS = 2;
